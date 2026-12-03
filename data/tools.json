@@ -949,7 +949,7 @@
         "app": "https://xdcdomains.xyz/"
       },
       "icon": "icons/xdcdomains-xyz.png",
-      "linkFails": 3,
+      "linkFails": 4,
       "linkStatus": "dead"
     },
     {
@@ -1785,9 +1785,7 @@
       "links": {
         "app": "https://redcurry.co/"
       },
-      "icon": "icons/redcurry-co.png",
-      "linkFails": 2,
-      "linkStatus": "dead"
+      "icon": "icons/redcurry-co.png"
     },
     {
       "id": "scenium",
@@ -1901,8 +1899,7 @@
       "links": {
         "app": "https://xdc.sale/"
       },
-      "icon": "icons/xdc-sale.png",
-      "linkFails": 1
+      "icon": "icons/xdc-sale.png"
     },
     {
       "id": "akka-finance",
@@ -2465,7 +2462,7 @@
       "links": {
         "app": "https://app.freewallet.org/auth/registration"
       },
-      "linkFails": 3,
+      "linkFails": 4,
       "linkStatus": "dead"
     },
     {

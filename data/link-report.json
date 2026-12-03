@@ -1,47 +1,33 @@
 {
-  "checked": "2026-11-25T11:45:03+00:00",
+  "checked": "2026-12-03T01:05:00+00:00",
   "dead": [
     {
       "type": "tool",
       "name": "XDC Web3 Domains",
       "url": "https://xdcdomains.xyz/",
       "error": 404,
-      "consecutiveFails": 3
-    },
-    {
-      "type": "tool",
-      "name": "Redcurry",
-      "url": "https://redcurry.co/",
-      "error": 404,
-      "consecutiveFails": 2
-    },
-    {
-      "type": "tool",
-      "name": "xdc.sale",
-      "url": "https://xdc.sale/",
-      "error": "TimeoutError",
-      "consecutiveFails": 1
+      "consecutiveFails": 4
     },
     {
       "type": "tool",
       "name": "Freewallet",
       "url": "https://app.freewallet.org/auth/registration",
       "error": 522,
-      "consecutiveFails": 3
+      "consecutiveFails": 4
     },
     {
       "type": "article",
       "name": "Plugin oracle documentation",
       "url": "https://plugin.global/developers/docs.html",
       "error": 404,
-      "consecutiveFails": 3
+      "consecutiveFails": 4
     },
     {
       "type": "article",
       "name": "Plugin FAQ / Knowledge Bytes",
       "url": "https://knowledge.plugin.global/index.html",
       "error": 404,
-      "consecutiveFails": 3
+      "consecutiveFails": 4
     }
   ],
   "blocked": [
@@ -61,6 +47,12 @@
       "type": "tool",
       "name": "Kinesis",
       "url": "https://kinesis.money/",
+      "status": 403
+    },
+    {
+      "type": "tool",
+      "name": "Redcurry",
+      "url": "https://redcurry.co/",
       "status": 403
     },
     {
