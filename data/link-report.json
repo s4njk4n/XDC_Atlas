@@ -1,33 +1,40 @@
 {
-  "checked": "2026-12-03T01:05:00+00:00",
+  "checked": "2026-12-09T15:31:09+00:00",
   "dead": [
     {
       "type": "tool",
       "name": "XDC Web3 Domains",
       "url": "https://xdcdomains.xyz/",
       "error": 404,
-      "consecutiveFails": 4
+      "consecutiveFails": 5
+    },
+    {
+      "type": "tool",
+      "name": "ComTech Gold",
+      "url": "https://comtechgold.com/",
+      "error": "TimeoutError",
+      "consecutiveFails": 1
     },
     {
       "type": "tool",
       "name": "Freewallet",
       "url": "https://app.freewallet.org/auth/registration",
       "error": 522,
-      "consecutiveFails": 4
+      "consecutiveFails": 5
     },
     {
       "type": "article",
       "name": "Plugin oracle documentation",
       "url": "https://plugin.global/developers/docs.html",
       "error": 404,
-      "consecutiveFails": 4
+      "consecutiveFails": 5
     },
     {
       "type": "article",
       "name": "Plugin FAQ / Knowledge Bytes",
       "url": "https://knowledge.plugin.global/index.html",
       "error": 404,
-      "consecutiveFails": 4
+      "consecutiveFails": 5
     }
   ],
   "blocked": [

@@ -949,7 +949,7 @@
         "app": "https://xdcdomains.xyz/"
       },
       "icon": "icons/xdcdomains-xyz.png",
-      "linkFails": 4,
+      "linkFails": 5,
       "linkStatus": "dead"
     },
     {
@@ -1749,7 +1749,8 @@
       "links": {
         "app": "https://comtechgold.com/"
       },
-      "icon": "icons/comtechgold-com.png"
+      "icon": "icons/comtechgold-com.png",
+      "linkFails": 1
     },
     {
       "id": "kinesis",
@@ -2462,7 +2463,7 @@
       "links": {
         "app": "https://app.freewallet.org/auth/registration"
       },
-      "linkFails": 4,
+      "linkFails": 5,
       "linkStatus": "dead"
     },
     {
