@@ -1636,7 +1636,8 @@
       ],
       "links": {
         "app": "https://www.lmnl.app/"
-      }
+      },
+      "icon": "icons/www-lmnl-app.png"
     },
     {
       "id": "certik-skynet-xdc",
