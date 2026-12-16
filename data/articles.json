@@ -972,7 +972,7 @@
       "source": "plugin.global",
       "author": "Plugin",
       "archived": false,
-      "linkFails": 5,
+      "linkFails": 6,
       "linkStatus": "dead"
     },
     {
@@ -982,7 +982,7 @@
       "source": "plugin.global",
       "author": "Plugin",
       "archived": false,
-      "linkFails": 5,
+      "linkFails": 6,
       "linkStatus": "dead"
     },
     {
