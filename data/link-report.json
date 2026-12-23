@@ -1,61 +1,61 @@
 {
-  "checked": "2026-12-16T13:45:26+00:00",
+  "checked": "2026-12-23T09:08:30+00:00",
   "dead": [
     {
       "type": "tool",
       "name": "Unitap",
       "url": "https://unitap.app/",
       "error": 308,
-      "consecutiveFails": 1
+      "consecutiveFails": 2
     },
     {
       "type": "tool",
       "name": "XDC Web3 Domains",
       "url": "https://xdcdomains.xyz/",
       "error": 404,
-      "consecutiveFails": 6
+      "consecutiveFails": 7
     },
     {
       "type": "tool",
       "name": "XSwap",
       "url": "https://xspswap.finance/",
       "error": 502,
-      "consecutiveFails": 1
+      "consecutiveFails": 2
     },
     {
       "type": "tool",
       "name": "ComTech Gold",
       "url": "https://comtechgold.com/",
       "error": "TimeoutError",
-      "consecutiveFails": 2
+      "consecutiveFails": 3
+    },
+    {
+      "type": "tool",
+      "name": "Eternis: Death Match",
+      "url": "https://eternisgame.com/",
+      "error": "OSError",
+      "consecutiveFails": 1
     },
     {
       "type": "tool",
       "name": "Freewallet",
       "url": "https://app.freewallet.org/auth/registration",
       "error": 522,
-      "consecutiveFails": 6
-    },
-    {
-      "type": "tool",
-      "name": "Bitfi",
-      "url": "https://bitfi.com/order",
-      "error": "TimeoutError",
-      "consecutiveFails": 1
+      "consecutiveFails": 7
     },
     {
       "type": "article",
       "name": "Plugin oracle documentation",
       "url": "https://plugin.global/developers/docs.html",
       "error": 404,
-      "consecutiveFails": 6
+      "consecutiveFails": 7
     },
     {
       "type": "article",
       "name": "Plugin FAQ / Knowledge Bytes",
       "url": "https://knowledge.plugin.global/index.html",
       "error": 404,
-      "consecutiveFails": 6
+      "consecutiveFails": 7
     }
   ],
   "blocked": [
@@ -69,6 +69,24 @@
       "type": "tool",
       "name": "xdc-connect",
       "url": "https://www.npmjs.com/package/xdc-connect",
+      "status": 403
+    },
+    {
+      "type": "tool",
+      "name": "XDCScan",
+      "url": "https://xdcscan.com/",
+      "status": 403
+    },
+    {
+      "type": "tool",
+      "name": "Apothem explorer",
+      "url": "https://testnet.xdcscan.com/",
+      "status": 403
+    },
+    {
+      "type": "tool",
+      "name": "Guarda",
+      "url": "https://guarda.co/app/",
       "status": 403
     },
     {

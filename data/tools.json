@@ -911,7 +911,8 @@
         "app": "https://unitap.app/"
       },
       "icon": "icons/unitap-app.png",
-      "linkFails": 1
+      "linkFails": 2,
+      "linkStatus": "dead"
     },
     {
       "id": "gas-zip",
@@ -950,7 +951,7 @@
         "app": "https://xdcdomains.xyz/"
       },
       "icon": "icons/xdcdomains-xyz.png",
-      "linkFails": 6,
+      "linkFails": 7,
       "linkStatus": "dead"
     },
     {
@@ -1228,7 +1229,8 @@
         "repo": "https://github.com/XSwapProtocol"
       },
       "icon": "icons/xspswap-finance.png",
-      "linkFails": 1
+      "linkFails": 2,
+      "linkStatus": "dead"
     },
     {
       "id": "tradefinex",
@@ -1753,7 +1755,7 @@
         "app": "https://comtechgold.com/"
       },
       "icon": "icons/comtechgold-com.png",
-      "linkFails": 2,
+      "linkFails": 3,
       "linkStatus": "dead"
     },
     {
@@ -2173,7 +2175,8 @@
       "links": {
         "app": "https://eternisgame.com/"
       },
-      "icon": "icons/eternisgame-com.png"
+      "icon": "icons/eternisgame-com.png",
+      "linkFails": 1
     },
     {
       "id": "0xf-tbol",
@@ -2467,7 +2470,7 @@
       "links": {
         "app": "https://app.freewallet.org/auth/registration"
       },
-      "linkFails": 6,
+      "linkFails": 7,
       "linkStatus": "dead"
     },
     {
@@ -2624,8 +2627,7 @@
       "links": {
         "app": "https://bitfi.com/order"
       },
-      "icon": "icons/bitfi-com.png",
-      "linkFails": 1
+      "icon": "icons/bitfi-com.png"
     },
     {
       "id": "arculus",
