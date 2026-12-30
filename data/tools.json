@@ -102,7 +102,8 @@
         "app": "https://xdcoutpost.xyz/XDC_Epoch_Notifier/",
         "repo": "https://github.com/s4njk4n/XDC_Epoch_Notifier"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "masternode-rewards-calculator",
@@ -125,7 +126,8 @@
         "app": "https://xdcoutpost.xyz/XDC_Masternode_Rewards_Calculator/",
         "repo": "https://github.com/s4njk4n/XDC_Masternode_Rewards_Calculator"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "xdc-node-behind-cgnat",
@@ -166,7 +168,8 @@
       "links": {
         "app": "https://xdcoutpost.xyz/"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "xdc-pqonchain",
@@ -188,7 +191,8 @@
         "app": "https://xdcoutpost.xyz/XDC_PQOnchain/",
         "repo": "https://github.com/s4njk4n/XDC_PQOnchain"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "xdc-send-offline-helper",
@@ -210,7 +214,8 @@
         "app": "https://xdcoutpost.xyz/XDC_Send_Offline_Helper/",
         "repo": "https://github.com/s4njk4n/XDC_Send_Offline_Helper"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "xdc-proof",
@@ -232,7 +237,8 @@
         "app": "https://xdcoutpost.xyz/XDC_Proof/",
         "repo": "https://github.com/s4njk4n/XDC_Proof"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "xdc-shopbot",
@@ -275,7 +281,8 @@
         "app": "https://xdcoutpost.xyz/XDC_FuelSharpNSW/",
         "repo": "https://github.com/s4njk4n/XDC_FuelSharpNSW"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "publicnexus",
@@ -576,7 +583,8 @@
         "app": "https://xdcoutpost.xyz/XDC_Network_Stats/",
         "repo": "https://github.com/s4njk4n/XDC_Network_Stats"
       },
-      "claimed": true
+      "claimed": true,
+      "linkFails": 1
     },
     {
       "id": "defillama-xdc",
@@ -911,7 +919,7 @@
         "app": "https://unitap.app/"
       },
       "icon": "icons/unitap-app.png",
-      "linkFails": 2,
+      "linkFails": 3,
       "linkStatus": "dead"
     },
     {
@@ -951,7 +959,7 @@
         "app": "https://xdcdomains.xyz/"
       },
       "icon": "icons/xdcdomains-xyz.png",
-      "linkFails": 7,
+      "linkFails": 8,
       "linkStatus": "dead"
     },
     {
@@ -1229,7 +1237,7 @@
         "repo": "https://github.com/XSwapProtocol"
       },
       "icon": "icons/xspswap-finance.png",
-      "linkFails": 2,
+      "linkFails": 3,
       "linkStatus": "dead"
     },
     {
@@ -1755,7 +1763,7 @@
         "app": "https://comtechgold.com/"
       },
       "icon": "icons/comtechgold-com.png",
-      "linkFails": 3,
+      "linkFails": 4,
       "linkStatus": "dead"
     },
     {
@@ -2175,8 +2183,7 @@
       "links": {
         "app": "https://eternisgame.com/"
       },
-      "icon": "icons/eternisgame-com.png",
-      "linkFails": 1
+      "icon": "icons/eternisgame-com.png"
     },
     {
       "id": "0xf-tbol",
@@ -2470,7 +2477,7 @@
       "links": {
         "app": "https://app.freewallet.org/auth/registration"
       },
-      "linkFails": 7,
+      "linkFails": 8,
       "linkStatus": "dead"
     },
     {
